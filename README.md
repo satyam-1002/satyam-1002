@@ -26,7 +26,7 @@ Hi 👋 I'm Satyam Singh
 - API integration and responsive layout  
 
 🔹 Internship
-- Web Development Intern (CODESOFT)  
+- Web Development Intern (VMAD Technologies)  
 - Worked on frontend projects using HTML, CSS, JavaScript  
 
 🔹 Currently Learning
