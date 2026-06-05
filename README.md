@@ -27,7 +27,7 @@ Hi 👋 I'm Satyam Singh
 
 🔹 Internship
 - Web Development Intern (VMAD Technologies)  
-- Worked on frontend projects using HTML, CSS, JavaScript  
+- Worked on frontend projects using HTML, CSS, JavaScript, React.js
 
 🔹 Currently Learning
 - Advanced DSA in Java  
